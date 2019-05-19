@@ -5,8 +5,6 @@ Welcome to the public_1st wiki!
 
 ふつうの行は、こんな感じ。
 
-```
-
 .test.py
 [source, python]
 ----
@@ -26,7 +24,7 @@ print('Hello Python !!')
       shell: rm {{ my_tmp_file }}
 ----
 
-link:\\server\share\whitepaper.pdf[Whitepaper]
+link:\\192.168.0.200\tmp-kun[Whitepaper]
 
 .テーブルタイトル
 |===
