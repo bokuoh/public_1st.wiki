@@ -1,0 +1,42 @@
+Welcome to the public_1st wiki!
+
+[.lead]
+この段落は、第一段落のスタイル(文字が大きいスタイル)が適用されます。
+
+ふつうの行は、こんな感じ。
+
+```
+
+.test.py
+[source, python]
+----
+print('Hello Python !!')
+----
+
+.test.yml
+[source, yaml]
+----
+- name: My Playbook
+  vars:
+    key: val
+  tasks:
+    - name: 1st task
+      shell: ls -l
+    - name: 2nd task
+      shell: rm {{ my_tmp_file }}
+----
+
+link:\\server\share\whitepaper.pdf[Whitepaper]
+
+.テーブルタイトル
+|===
+|カラム名1 |カラム名2 |カラム名3 
+
+|セル11
+|セル12
+|セル13
+
+|セル21
+|セル22
+|セル23
+|===
